@@ -13,6 +13,6 @@
 - :technologist: I love using Software as a solution for every `Problem`.
 - ✍️  In my free time, I pursue Graphic Design
 - :thinking:I possess the skill of self-learning, as I learn from open-access resources..
-- 🌱  I'm on track for learning more about Artificial Intelligence, Systems Design, and Cloud Architecture.
+- 🌱  I'm on track for learning more about `Artificial Intelligence`& `Systems Design`.
 - :boom: You can visit [MY WEBSITE]( ).
 <br>
